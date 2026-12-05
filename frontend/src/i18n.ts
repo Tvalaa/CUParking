@@ -9,8 +9,33 @@ const ka: Record<keyof typeof en, string> = {
   switchLanguage: 'ენის შეცვლა', home: 'მთავარი', university: 'კავკასიის უნივერსიტეტი', parkingPortal: 'პარკირების პორტალი', search: 'ადგილის ძიება', searchSpaces: 'პარკირების ადგილების ძიება', mainNavigation: 'მთავარი ნავიგაცია', overview: 'მიმოხილვა', parkingSpaces: 'პარკირების ადგილები', availability: 'ხელმისაწვდომობა', howItWorks: 'როგორ მუშაობს', servicesOnline: 'სერვისები ჩართულია', previewMode: 'წინასწარი ხედი · API გათიშულია', checkingServices: 'სერვისების შემოწმება…', signInOrRegister: 'შესვლა ან რეგისტრაცია', signIn: 'შესვლა', sampleData: 'სატესტო მონაცემები', darkTheme: 'მუქი თემის ჩართვა', lightTheme: 'ღია თემის ჩართვა', campusServices: 'კამპუსის სერვისები', parking: 'პარკირება', campusParking: 'კამპუსის პარკირება', parkingSubtitle: 'იპოვეთ თავისუფალი ადგილი და დაგეგმეთ კამპუსში ვიზიტი.', makeReservation: 'ადგილის დაჯავშნა', parkingOverview: 'პარკირების მიმოხილვა', availableSpaces: 'თავისუფალი ადგილები', readyToReserve: 'ხელმისაწვდომია დასაჯავშნად', occupied: 'დაკავებულია', currentlyInUse: 'ამჟამად გამოყენებაშია', reserved: 'დაჯავშნილია', upcomingArrivals: 'მომავალი ვიზიტები', campusLot: 'კამპუსის ავტოსადგომი', mainCampus: 'მთავარი კამპუსი', operatingHours: 'სამუშაო საათები', liveParkingLayout: 'პარკირების განლაგება', layoutHint: 'აირჩიეთ ადგილი კატეგორიისა და სტატუსის სანახავად.', illustrativeOnly: 'საილუსტრაციო', statusLegend: 'პარკირების სტატუსები', available: 'თავისუფალი', unavailable: 'მიუწვდომელი', standard: 'სტანდარტული', vip: 'VIP', accessible: 'ადაპტირებული', staff: 'პერსონალი', standardShort: 'STD', vipShort: 'VIP', accessibleShort: 'ADA', staffShort: 'STF', drivingAisle: 'საერთო სამოძრაო ზოლი', sharedEntryExit: 'საერთო შესასვლელი და გასასვლელი', campusBuilding: 'კამპუსი', noSpacesFound: 'შესაბამისი ადგილი ვერ მოიძებნა.', showingSpaces: 'ნაჩვენებია {{count}} ადგილი', sampleDataDisclaimer: 'სინთეზური წინასწარი ხედი · არა ცოცხალი მონაცემი', findASpace: 'ადგილის მოძებნა', filterByCategory: 'გაფილტრეთ განლაგება კატეგორიის მიხედვით.', spaceOrCategory: 'ადგილის ნომერი ან კატეგორია', searchPlaceholder: 'მაგალითად: ნომერი ან „VIP“', clearSearch: 'ძიების გასუფთავება', allSpaces: 'ყველა ადგილი', spaceDetails: 'ადგილის დეტალები', selectedSpace: 'არჩეული პარკირების ადგილი', spaceNumber: 'ადგილი {{number}}', canBeReserved: 'ხელმისაწვდომია დასაჯავშნად', reservationUnavailable: 'ახლა დაჯავშნა შეუძლებელია', signInToReserve: 'შედით დასაჯავშნად', demoNoticeTitle: 'წინასწარი ხედი.', demoNotice: 'აქ ნაჩვენებია სატესტო მონაცემები. დაჯავშნა და ანგარიშზე წვდომა დაემატება სერვერის სამუშაო პროცესების იმპლემენტაციის შემდეგ.', independentSystem: 'უნივერსიტეტის დამოუკიდებელი პარკირების სისტემა', createYourAccount: 'შექმენით ანგარიში', welcomeBack: 'კეთილი იყოს თქვენი დაბრუნება', registerSubtitle: 'დასაწყებად გამოიყენეთ უნივერსიტეტის ელფოსტა.', loginSubtitle: 'შედით უნივერსიტეტის ანგარიშით.', register: 'რეგისტრაცია', fullName: 'სრული სახელი', fullNamePlaceholder: 'სახელი და გვარი', universityEmail: 'უნივერსიტეტის ელფოსტა', vehiclePlate: 'ავტომობილის ნომერი', platePlaceholder: 'მაგალითად, AB-123-CD', password: 'პაროლი', passwordRequirement: 'მინიმუმ 12 სიმბოლო', confirmPassword: 'გაიმეორეთ პაროლი', agreeToTerms: 'ვეთანხმები', privacyAndAgreement: 'კონფიდენციალურობის შეტყობინებასა და მომხმარებლის შეთანხმებას', forgotPassword: 'დაგავიწყდათ პაროლი?', createAccount: 'ანგარიშის შექმნა', orContinueWith: 'ან გააგრძელეთ', continueWithGoogle: 'Google', show: 'ჩვენება', hide: 'დამალვა', backToParking: 'პარკირებაზე დაბრუნება', authNotReady: 'ანგარიშის რეგისტრაცია და შესვლა ჯერ არ არის ჩართული. ეს გვერდი დიზაინის წინასწარი ვერსიაა; ავტორიზაცია შემდეგ ფაზაში განხორციელდება.', passwordResetNotReady: 'პაროლის აღდგენა ხელმისაწვდომი გახდება ავტორიზაციის სამუშაო პროცესთან ერთად.', externalSignInUnavailable: 'გარე შესვლა კონფიგურირებული არ არის. სერვისის ჩართვის შემდეგ გამოიყენეთ უნივერსიტეტის ელფოსტა.',
 }
 
+const authEn = {
+  signOut: 'Sign out', registrationSent: 'If the address can be used, check your email for the verification link.',
+  localMailLink: 'Local development verification link', localResetLink: 'Local development password reset link', forgotSent: 'If the address has an account, check your email for reset instructions.',
+  loginFailed: 'Sign-in failed. Check your details and verify your email first.', verificationComplete: 'Email verified. You can sign in now.',
+  resetComplete: 'Password updated. You can sign in with the new password.', passwordsDiffer: 'The passwords do not match.',
+  networkError: 'The service is unavailable. Check that the app is running and try again.', accountLoading: 'Checking your account…',
+  resetPasswordTitle: 'Set a new password',
+  privacyStatementTitle: 'Privacy statement (test version)',
+  privacyStatementBody: 'This test version uses your email for registration, email confirmation, sign-in and password recovery. Account data is stored in the project’s local database. This temporary statement will be reviewed and replaced before production.',
+  registrationLocalSent: 'Use the local development link below to confirm your email. No email was sent.',
+  forgotLocalSent: 'Use the local development link below to reset your password. No email was sent.',
+}
+const authKa = {
+  signOut: 'გამოსვლა', registrationSent: 'თუ მისამართი რეგისტრაციისთვის ვარგისია, შეამოწმეთ ელფოსტა დასადასტურებელი ბმულისთვის.', localResetLink: 'პაროლის აღდგენის ლოკალური ბმული',
+  localMailLink: 'ლოკალური სატესტო დადასტურების ბმული', forgotSent: 'თუ ამ მისამართზე ანგარიში არსებობს, შეამოწმეთ პაროლის აღდგენის ინსტრუქციები.',
+  loginFailed: 'შესვლა ვერ მოხერხდა. გადაამოწმეთ მონაცემები და ჯერ დაადასტურეთ ელფოსტა.', verificationComplete: 'ელფოსტა დადასტურებულია. ახლა შეგიძლიათ შეხვიდეთ.',
+  resetComplete: 'პაროლი განახლდა. შეგიძლიათ ახალი პაროლით შეხვიდეთ.', passwordsDiffer: 'პაროლები არ ემთხვევა.',
+  networkError: 'სერვისი მიუწვდომელია. გადაამოწმეთ, რომ აპლიკაცია მუშაობს და სცადეთ ხელახლა.', accountLoading: 'ანგარიშის შემოწმება…',
+  resetPasswordTitle: 'ახალი პაროლის დაყენება',
+  privacyStatementTitle: 'კონფიდენციალურობის განცხადება (სატესტო ვერსია)',
+  privacyStatementBody: 'სატესტო ვერსია თქვენს ელფოსტას იყენებს რეგისტრაციისთვის, დადასტურებისთვის, შესვლისა და პაროლის აღდგენისთვის. ანგარიშის მონაცემები ინახება პროექტის ლოკალურ მონაცემთა ბაზაში. ეს დროებითი განცხადება გადაიხედება და შეიცვლება წარმოებაში გაშვებამდე.',
+  registrationLocalSent: 'ელფოსტის დასადასტურებლად გამოიყენეთ ქვემოთ მოცემული ლოკალური ბმული. ელფოსტა არ გაგზავნილა.',
+  forgotLocalSent: 'პაროლის აღსადგენად გამოიყენეთ ქვემოთ მოცემული ლოკალური ბმული. ელფოსტა არ გაგზავნილა.',
+}
+
 void i18n.use(initReactI18next).init({
-  resources: { en: { translation: en }, ka: { translation: ka } },
+  resources: { en: { translation: { ...en, ...authEn } }, ka: { translation: { ...ka, ...authKa } } },
   lng: 'en',
   fallbackLng: 'en',
   interpolation: { escapeValue: false },

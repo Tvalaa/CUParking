@@ -1,116 +1,277 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíãM5N‹Z–‹­¦ëeŠw¬Õ¥µÁ½ÉĞìÕÍ•™™•Ğ°ÕÍ•MÑ…Ñ”ô™É½´€É•…Ğœ)¥µÁ½ÉĞì1¥¹¬°9…Ù¥…Ñ”°I½ÕÑ”°I½ÕÑ•Ì°ÕÍ•1½…Ñ¥½¸ô™É½´€É•…ĞµÉ½ÕÑ•Èµ‘½´œ)¥µÁ½ÉĞìÕÍ•QÉ…¹Í±…Ñ¥½¸ô™É½´€É•…Ğµ¤Äá¹•áĞœ)¥µÁ½ÉĞ¤Äá¸™É½´€œ¸½¤Äá¸œ()ÑåÁ”MÁ…•…Ñ•½Éä€ô€ÍÑ…¹‘…Éœğ€Ù¥Àœğ€…•ÍÍ¥‰±”œğ€ÍÑ…™˜œ)ÑåÁ”MÁ…•MÑ…ÑÕÌ€ô€…Ù…¥±…‰±”œğ€É•Í•ÉÙ•œğ€½ÕÁ¥•œğ€Õ¹…Ù…¥±…‰±”œ)ÑåÁ”A…É­¥¹MÁ…”€ôì¹Õµ‰•Èè¹Õµ‰•Èì…Ñ•½ÉäèMÁ…•…Ñ•½ÉäìÍÑ…ÑÕÌèMÁ…•MÑ…ÑÕÌô)ÑåÁ”!•…±Ñ €ôìÍÑ…ÑÕÌèÍÑÉ¥¹œì‘…Ñ…‰…Í”èÍÑÉ¥¹œô()½¹ÍĞÍÁ…•ÌèA…É­¥¹MÁ…•mt€ôÉÉ…ä¹™É½´¡ì±•¹Ñ è€ÈÔô°€¡|°¥¹‘•à¤€ôø€¡ì(€¹Õµ‰•Èè¥¹‘•à€¬€Ä°(€…Ñ•½Éäè¥¹‘•à€ğ€ÄÔ€ü€ÍÑ…¹‘…Éœ€è¥¹‘•à€ğ€Ää€ü€Ù¥Àœ€è¥¹‘•à€ğ€ÈÈ€ü€…•ÍÍ¥‰±”œ€è€ÍÑ…™˜œ°(€ÍÑ…ÑÕÌè€¡l…Ù…¥±…‰±”œ°€½ÕÁ¥•œ°€…Ù…¥±…‰±”œ°€É•Í•ÉÙ•œ°€…Ù…¥±…‰±”œ°€½ÕÁ¥•œ°€…Ù…¥±…‰±”œ°€…Ù…¥±…‰±”œ°€Õ¹…Ù…¥±…‰±”œ°€…Ù…¥±…‰±”œ°€É•Í•ÉÙ•œ°€…Ù…¥±…‰±”œ°€½ÕÁ¥•œ°€…Ù…¥±…‰±”œ°€…Ù…¥±…‰±”œ°€…Ù…¥±…‰±”œ°€½ÕÁ¥•œ°€…Ù…¥±…‰±”œ°€É•Í•ÉÙ•œ°€…Ù…¥±…‰±”œ°€…Ù…¥±…‰±”œ°€½ÕÁ¥•œ°€…Ù…¥±…‰±”œ°€…Ù…¥±…‰±”œ°€…Ù…¥±…‰±”t…ÌMÁ…•MÑ…ÑÕÍmt¥m¥¹‘•át°)ô¤¤()™Õ¹Ñ¥½¸1…¹Õ…•	ÕÑÑ½¸ ¤ì(€½¹ÍĞìĞô€ôÕÍ•QÉ…¹Í±…Ñ¥½¸ ¤(€É•ÑÕÉ¸€ñ‰ÕÑÑ½¸±…ÍÍ9…µ”ô‰ÕÑ¥±¥Ñäµ‰ÕÑÑ½¸±…¹Õ…”µ‰ÕÑÑ½¸ˆ½¹±¥¬õì ¤€ôø¤Äá¸¹¡…¹•1…¹Õ…”¡¤Äá¸¹±…¹Õ…”€ôôô€•¸œ€ü€­„œ€è€•¸œ¥ô…É¥„µ±…‰•°õíĞ Íİ¥Ñ¡1…¹Õ…”œ¥ôùí¤Äá¸¹±…¹Õ…”€ôôô€•¸œ€ü€Ÿ†—†C†€œ€è€¹œôğ½‰ÕÑÑ½¸ø)ô()™Õ¹Ñ¥½¸A…É­¥¹A…” ¤ì(€½¹ÍĞìĞô€ôÕÍ•QÉ…¹Í±…Ñ¥½¸ ¤(€½¹ÍĞm¡•…±Ñ °Í•Ñ!•…±Ñ¡t€ôÕÍ•MÑ…Ñ”ğ¡•­¥¹œœğ€É•…‘äœğ€½™™±¥¹”œø ¡•­¥¹œœ¤(€½¹ÍĞmÅÕ•Éä°Í•ÑEÕ•Éåt€ôÕÍ•MÑ…Ñ” œœ¤(€½¹ÍĞm…Ñ•½Éä°Í•Ñ…Ñ•½Éåt€ôÕÍ•MÑ…Ñ” …±°œ¤(€½¹ÍĞmÍ•±•Ñ•°Í•ÑM•±•Ñ•‘t€ôÕÍ•MÑ…Ñ”ñA…É­¥¹MÁ…”ø¡ÍÁ…•ÍlÁt¤(€½¹ÍĞm‘…É¬°Í•Ñ…É­t€ôÕÍ•MÑ…Ñ”  ¤€ôø±½…±MÑ½É…”¹•Ñ%Ñ•´ ÔµÁ…É­¥¹œµÑ¡•µ”œ¤€ôôô€‘…É¬œ¤((€ÕÍ•™™•Ğ  ¤€ôøì(€€€™•Ñ  œ½…Á¤½¡•…±Ñ œ¤(€€€€€€¹Ñ¡•¸ ¡É•ÍÁ½¹Í”¤€ôøì¥˜€ …É•ÍÁ½¹Í”¹½¬¤Ñ¡É½Ü¹•ÜÉÉ½È A$Õ¹…Ù…¥±…‰±”œ¤ìÉ•ÑÕÉ¸É•ÍÁ½¹Í”¹©Í½¸ ¤…ÌAÉ½µ¥Í”ñ!•…±Ñ øô¤(€€€€€€¹Ñ¡•¸  ¤€ôøÍ•Ñ!•…±Ñ  É•…‘äœ¤¤(€€€€€€¹…Ñ   ¤€ôøÍ•Ñ!•…±Ñ  ½™™±¥¹”œ¤¤(€ô°mt¤((€½¹ÍĞÑ½±•Q¡•µ”€ô€ ¤€ôøÍ•Ñ…É¬ ¡ÕÉÉ•¹Ğ¤€ôøì(€€€±½…±MÑ½É…”¹Í•Ñ%Ñ•´ ÔµÁ…É­¥¹œµÑ¡•µ”œ°ÕÉÉ•¹Ğ€ü€±¥¡Ğœ€è€‘…É¬œ¤(€€€É•ÑÕÉ¸€…ÕÉÉ•¹Ğ(€ô¤(€½¹ÍĞ™¥±Ñ•É•€ôÍÁ…•Ì¹™¥±Ñ•È ¡ÍÁ…”¤€ôøì(€€€½¹ÍĞÅÕ•Éå5…Ñ €ô€…ÅÕ•ÉäñğMÑÉ¥¹œ¡ÍÁ…”¹¹Õµ‰•È¤¹¥¹±Õ‘•Ì¡ÅÕ•Éä¹ÑÉ¥´ ¤¤ñğĞ¡ÍÁ…”¹…Ñ•½Éä¤¹Ñ½1½İ•É…Í” ¤¹¥¹±Õ‘•Ì¡ÅÕ•Éä¹ÑÉ¥´ ¤¹Ñ½1½İ•É…Í” ¤¤(€€€É•ÑÕÉ¸ÅÕ•Éå5…Ñ €˜˜€¡…Ñ•½Éä€ôôô€…±°œñğÍÁ…”¹…Ñ•½Éä€ôôô…Ñ•½Éä¤(€ô¤(€½¹ÍĞ…Ù…¥±…‰±”€ôÍÁ…•Ì¹™¥±Ñ•È ¡ÍÁ…”¤€ôøÍÁ…”¹ÍÑ…ÑÕÌ€ôôô€…Ù…¥±…‰±”œ¤¹±•¹Ñ (€½¹ÍĞ½ÕÁ¥•€ôÍÁ…•Ì¹™¥±Ñ•È ¡ÍÁ…”¤€ôøÍÁ…”¹ÍÑ…ÑÕÌ€ôôô€½ÕÁ¥•œ¤¹±•¹Ñ (€½¹ÍĞÉ•Í•ÉÙ•€ôÍÁ…•Ì¹™¥±Ñ•È ¡ÍÁ…”¤€ôøÍÁ…”¹ÍÑ…ÑÕÌ€ôôô€É•Í•ÉÙ•œ¤¹±•¹Ñ ((€É•ÑÕÉ¸€ (€€€€ñ‘¥Ø±…ÍÍ9…µ”õí‘…Í¡‰½…É€‘í‘…É¬€ü€Ñ¡•µ”µ‘…É¬œ€è€œõôø(€€€€€€ñ…Í¥‘”±…ÍÍ9…µ”ô‰Í¥‘•‰…Èˆø(€€€€€€€€ñ1¥¹¬Ñ¼ôˆ¼ˆ±…ÍÍ9…µ”ô‰¥¹ÍÑ¥ÑÕÑ¥½¸µ…Éˆ…É¥„µ±…‰•°õíĞ ¡½µ”œ¥ôø(€€€€€€€€€€ñÍÁ…¸±…ÍÍ9…µ”ô‰Õ¹¥Ù•ÉÍ¥Ñäµµ…É¬ˆ…É¥„µ¡¥‘‘•¸ô‰ÑÉÕ”ˆøñÍÁ…¸ùTğ½ÍÁ…¸øğ½ÍÁ…¸ø(€€€€€€€€€€ñÍÁ…¸øñÍÑÉ½¹œùíĞ Õ¹¥Ù•ÉÍ¥Ñäœ¥ôğ½ÍÑÉ½¹œøñÍµ…±°ùíĞ Á…É­¥¹A½ÉÑ…°œ¥ôğ½Íµ…±°øğ½ÍÁ…¸ø(€€€€€€€€ğ½1¥¹¬ø(€€€€€€€€ñ±…‰•°±…ÍÍ9…µ”ô‰Í¥‘”µÍ•…É ˆøñÍÁ…¸…É¥„µ¡¥‘‘•¸ô‰ÑÉÕ”ˆûŠ2Tğ½ÍÁ…¸øñ¥¹ÁÕĞÙ…±Õ”õíÅÕ•Éåô½¹¡…¹”õì¡•Ù•¹Ğ¤€ôøÍ•ÑEÕ•Éä¡•Ù•¹Ğ¹Ñ…É•Ğ¹Ù…±Õ”¥ôÁ±…•¡½±‘•ÈõíĞ Í•…É œ¥ô…É¥„µ±…‰•°õíĞ Í•…É¡MÁ…•Ìœ¥ô€¼øñ­‰ù,ğ½­‰øğ½±…‰•°ø(€€€€€€€€ñ¹…Ø±…ÍÍ9…µ”ô‰Í¥‘”µ¹…Øˆ…É¥„µ±…‰•°õíĞ µ…¥¹9…Ù¥…Ñ¥½¸œ¥ôø(€€€€€€€€€€ñ„±…ÍÍ9…µ”ô‰¹…Øµ±¥¹¬…Ñ¥Ù”ˆ¡É•˜ôˆ½Ù•ÉÙ¥•ÜˆøñÍÁ…¸ûŠ2ğ½ÍÁ…¸ùíĞ ½Ù•ÉÙ¥•Üœ¥ôğ½„ø(€€€€€€€€€€ñ„±…ÍÍ9…µ”ô‰¹…Øµ±¥¹¬ˆ¡É•˜ôˆÍÁ…•ÌˆøñÍÁ…¸ûŠZ˜ğ½ÍÁ…¸ùíĞ Á…É­¥¹MÁ…•Ìœ¥ôğ½„ø(€€€€€€€€€€ñ„±…ÍÍ9…µ”ô‰¹…Øµ±¥¹¬ˆ¡É•˜ôˆ…Ù…¥±…‰¥±¥ÑäˆøñÍÁ…¸ûŠ^Üğ½ÍÁ…¸ùíĞ …Ù…¥±…‰¥±¥Ñäœ¥ôğ½„ø(€€€€€€€€€€ñ„±…ÍÍ9…µ”ô‰¹…Øµ±¥¹¬ˆ¡É•˜ôˆ…‰½ÕĞˆøñÍÁ…¸ûŠN`ğ½ÍÁ…¸ùíĞ ¡½İ%Ñ]½É­Ìœ¥ôğ½„ø(€€€€€€€€ğ½¹…Øø(€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰Í¥‘•‰…Èµ‰½ÑÑ½´ˆø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰½¹¹•Ñ¥½¸µÍÑ…Ñ”ˆøñÍÁ…¸±…ÍÍ9…µ”õí½¹¹•Ñ¥½¸µ‘½Ğ€‘í¡•…±Ñ¡õô€¼øñÍÁ…¸ùí¡•…±Ñ €ôôô€É•…‘äœ€üĞ Í•ÉÙ¥•Í=¹±¥¹”œ¤€è¡•…±Ñ €ôôô€½™™±¥¹”œ€üĞ ÁÉ•Ù¥•İ5½‘”œ¤€èĞ ¡•­¥¹M•ÉÙ¥•Ìœ¥ôğ½ÍÁ…¸øğ½‘¥Øø(€€€€€€€€€€ñ1¥¹¬±…ÍÍ9…µ”ô‰Í¥‘•‰…ÈµÍ¥¹¥¸ˆÑ¼ôˆ½É•¥ÍÑ•ÈˆøñÍÁ…¸ûŠ\ğ½ÍÁ…¸ùíĞ Í¥¹%¹=ÉI•¥ÍÑ•Èœ¥ôğ½1¥¹¬ø(€€€€€€€€ğ½‘¥Øø(€€€€€€ğ½…Í¥‘”ø((€€€€€€ñµ…¥¸±…ÍÍ9…µ”ô‰‘…Í¡‰½…Éµµ…¥¸ˆ¥ô‰½Ù•ÉÙ¥•Üˆø(€€€€€€€€ñ¡•…‘•È±…ÍÍ9…µ”ô‰‘…Í¡‰½…ÉµÑ½Á‰…Èˆø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰µ½‰¥±”µ‰É…¹ˆøñÍÁ…¸±…ÍÍ9…µ”ô‰Õ¹¥Ù•ÉÍ¥Ñäµµ…É¬Íµ…±°ˆøñÍÁ…¸ùTğ½ÍÁ…¸øğ½ÍÁ…¸øñÍÑÉ½¹œùíĞ Á…É­¥¹A½ÉÑ…°œ¥ôğ½ÍÑÉ½¹œøğ½‘¥Øø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰Ñ½Á‰…ÈµÍÁ…•Èˆ€¼ø(€€€€€€€€€€ñÍÁ…¸±…ÍÍ9…µ”ô‰ÁÉ•Ù¥•ÜµÁ¥±°ˆøñÍÁ…¸€¼ùíĞ Í…µÁ±•…Ñ„œ¥ôğ½ÍÁ…¸ø(€€€€€€€€€€ñ1…¹Õ…•	ÕÑÑ½¸€¼ø(€€€€€€€€€€ñ‰ÕÑÑ½¸±…ÍÍ9…µ”ô‰ÕÑ¥±¥Ñäµ‰ÕÑÑ½¸Ñ¡•µ”µ‰ÕÑÑ½¸ˆ½¹±¥¬õíÑ½±•Q¡•µ•ô…É¥„µ±…‰•°õí‘…É¬€üĞ ±¥¡ÑQ¡•µ”œ¤€èĞ ‘…É­Q¡•µ”œ¥ôùí‘…É¬€ü€ŸŠbğœ€è€ŸŠ^@ôğ½‰ÕÑÑ½¸ø(€€€€€€€€€€ñ1¥¹¬Ñ¼ôˆ½É•¥ÍÑ•Èˆ±…ÍÍ9…µ”ô‰Ñ½ÀµÍ¥¹¥¸ˆùíĞ Í¥¹%¸œ¥ôğ½1¥¹¬ø(€€€€€€€€ğ½¡•…‘•Èø((€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰Á…”µ½¹Ñ•¹Ğˆø(€€€€€€€€€€ñÍ•Ñ¥½¸±…ÍÍ9…µ”ô‰Á…”µ¡•…‘¥¹œˆø(€€€€€€€€€€€€ñ‘¥ØøñÀ±…ÍÍ9…µ”ô‰‰É•…‘ÉÕµˆˆùíĞ …µÁÕÍM•ÉÙ¥•Ìœ¥ô€ñÍÁ…¸ø¼ğ½ÍÁ…¸øíĞ Á…É­¥¹œœ¥ôğ½Àøñ ÄùíĞ …µÁÕÍA…É­¥¹œœ¥ôğ½ ÄøñÀ±…ÍÍ9…µ”ô‰¡•…‘¥¹œµÍÕ‰Ñ¥Ñ±”ˆùíĞ Á…É­¥¹MÕ‰Ñ¥Ñ±”œ¥ôğ½Àøğ½‘¥Øø(€€€€€€€€€€€€ñ1¥¹¬Ñ¼ôˆ½É•¥ÍÑ•Èˆ±…ÍÍ9…µ”ô‰ÁÉ¥µ…Éäµ‰ÕÑÑ½¸ˆøñÍÁ…¸û¾ò,ğ½ÍÁ…¸ùíĞ µ…­•I•Í•ÉÙ…Ñ¥½¸œ¥ôğ½1¥¹¬ø(€€€€€€€€€€ğ½Í•Ñ¥½¸ø((€€€€€€€€€€ñÍ•Ñ¥½¸±…ÍÍ9…µ”ô‰ÍÑ…ÑÌµÉ¥ˆ¥ô‰…Ù…¥±…‰¥±¥Ñäˆ…É¥„µ±…‰•°õíĞ Á…É­¥¹=Ù•ÉÙ¥•Üœ¥ôø(€€€€€€€€€€€€ñ…ÉÑ¥±”±…ÍÍ9…µ”ô‰ÍÑ…Ğµ…Éˆøñ‘¥Ø±…ÍÍ9…µ”ô‰ÍÑ…Ğµ±…‰•°ˆøñÍÁ…¸±…ÍÍ9…µ”ô‰ÍÑ…Ğµ¥½¸É••¸ˆûŠZ˜ğ½ÍÁ…¸ùíĞ …Ù…¥±…‰±•MÁ…•Ìœ¥ôğ½‘¥ØøñÍÑÉ½¹œùí…Ù…¥±…‰±•ôñÍµ…±°ø€¼€ÈÔğ½Íµ…±°øğ½ÍÑÉ½¹œøñÍÁ…¸±…ÍÍ9…µ”ô‰ÍÑ…Ğµ¹½Ñ”ˆùíĞ É•…‘åQ½I•Í•ÉÙ”œ¥ôğ½ÍÁ…¸øğ½…ÉÑ¥±”ø(€€€€€€€€€€€€ñ…ÉÑ¥±”±…ÍÍ9…µ”ô‰ÍÑ…Ğµ…Éˆøñ‘¥Ø±…ÍÍ9…µ”ô‰ÍÑ…Ğµ±…‰•°ˆøñÍÁ…¸±…ÍÍ9…µ”ô‰ÍÑ…Ğµ¥½¸Í±…Ñ”ˆûŠ^$ğ½ÍÁ…¸ùíĞ ½ÕÁ¥•œ¥ôğ½‘¥ØøñÍÑÉ½¹œùí½ÕÁ¥•‘ôñÍµ…±°ø€¼€ÈÔğ½Íµ…±°øğ½ÍÑÉ½¹œøñÍÁ…¸±…ÍÍ9…µ”ô‰ÍÑ…Ğµ¹½Ñ”ˆùíĞ ÕÉÉ•¹Ñ±å%¹UÍ”œ¥ôğ½ÍÁ…¸øğ½…ÉÑ¥±”ø(€€€€€€€€€€€€ñ…ÉÑ¥±”±…ÍÍ9…µ”ô‰ÍÑ…Ğµ…Éˆøñ‘¥Ø±…ÍÍ9…µ”ô‰ÍÑ…Ğµ±…‰•°ˆøñÍÁ…¸±…ÍÍ9…µ”ô‰ÍÑ…Ğµ¥½¸‰±Õ”ˆûŠ^Üğ½ÍÁ…¸ùíĞ É•Í•ÉÙ•œ¥ôğ½‘¥ØøñÍÑÉ½¹œùíÉ•Í•ÉÙ•‘ôñÍµ…±°ø€¼€ÈÔğ½Íµ…±°øğ½ÍÑÉ½¹œøñÍÁ…¸±…ÍÍ9…µ”ô‰ÍÑ…Ğµ¹½Ñ”ˆùíĞ ÕÁ½µ¥¹ÉÉ¥Ù…±Ìœ¥ôğ½ÍÁ…¸øğ½…ÉÑ¥±”ø(€€€€ƒ[h‘éì¶»§q«^t\XÛHÛ\ÜÓ˜[YOHœİ]XØ\™İXØ\™]ˆÛ\ÜÓ˜[YOHœİ][X™[Ü[ˆÛ\ÜÓ˜[YOHœİ]ZXÛÛˆ[X™\ˆ¸£%ÜÜ[İ
-	ØØ[\\Óİ	Ê_OÙ]İ›Û™Ïİ
-	ÛXZ[Ø[\\ÉÊ_OÜİ›Û™ÏÜ[ˆÛ\ÜÓ˜[YOHœİ][›İHİ
-	ÛÜ\˜][™Òİ\œÉÊ_NˆÎŒ8 $ÌŒÜÜ[Ø\XÛO‚ˆÜÙXİ[Û‚‚ˆÙXİ[ÛˆÛ\ÜÓ˜[YOH˜ÛÛ[\[™[İ\[™[ˆYHœÜXÙ\È‚ˆ]ˆÛ\ÜÓ˜[YOHœ[™[ZXY[™È‚ˆ]]ˆÛ\ÜÓ˜[YOHœ[™[]]K[[™HÜ[ˆÛ\ÜÓ˜[YOHœÙXİ[Û‹ZXÛÛˆ¸¥©ÜÜ[İ
-	Û]™T\šÚ[™Ó^[İ]	Ê_OÚÙ]İ
-	Û^[İ][	Ê_OÜÙ]‚ˆÜ[ˆÛ\ÜÓ˜[YOHœØ[\K]YÈİ
-	Ú[\İ˜]]™SÛ›IÊ_OÜÜ[‚ˆÙ]‚ˆ]ˆÛ\ÜÓ˜[YOH›YÙ[™ˆ\šXK[X™[^İ
-	Üİ]\ÓYÙ[™	Ê_O‚ˆÊÉØ]˜Z[X›IË	ÛØØİ\YY	Ë	Ü™\Ù\™Y	Ë	İ[˜]˜Z[X›I×H\ÈÜXÙTİ]\Ö×JK›X\
+import { useEffect, useState, type FormEvent } from 'react'
+import { Link, Navigate, Route, Routes, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
+import i18n from './i18n'
 
-İ]\ÊHOˆÜ[ˆÙ^O^Üİ]\ßOHÛ\ÜÓ˜[YO^ØYÙ[™Yİ	Üİ]\ßXHÏİ
-İ]\Ê_OÜÜ[Š_BˆÙ]‚ˆ]ˆÛ\ÜÓ˜[YOH›İ\ØÙ[™H‚ˆ]ˆÛ\ÜÓ˜[YOH›İYYÙK[X™[İ
-	ØØ[\\ĞZ[[™ÉÊ_OÙ]‚ˆ]ˆÛ\ÜÓ˜[YOH›İYÜšYˆ\šXK[X™[^İ
-	Ü\šÚ[™ÔÜXÙ\ÉÊ_O‚ˆÙš[\™Y™š[\Š
-ÜXÙJHOˆÜXÙK›[X™\ˆHL
-K›X\
+type SpaceCategory = 'standard' | 'vip' | 'accessible' | 'staff'
+type SpaceStatus = 'available' | 'reserved' | 'occupied' | 'unavailable'
+type ParkingSpace = { number: number; category: SpaceCategory; status: SpaceStatus }
+type Health = { status: string; database: string }
 
-ÜXÙJHOˆÜXÙU[HÙ^O^ÜÜXÙK›[X™\ŸHÜXÙO^ÜÜXÙ_HÙ[XİY^ÜÙ[XİY›[X™\ˆOOHÜXÙK›[X™\ŸHÛ”Ù[Xİ^ÜÙ]Ù[XİYHÏŠ_Bˆ]ˆÛ\ÜÓ˜[YOH™š]š[™ËXZ\ÛHÜ[¸¡¤ÜÜ[Ü[İ
-	Ùš]š[™ĞZ\ÛIÊ_OÜÜ[Ü[¸¡¤ÜÜ[Ù]‚ˆÙš[\™Y™š[\Š
-ÜXÙJHOˆÜXÙK›[X™\ˆˆL
-K›X\
+const spaces: ParkingSpace[] = Array.from({ length: 25 }, (_, index) => ({
+  number: index + 1,
+  category: index < 15 ? 'standard' : index < 19 ? 'vip' : index < 22 ? 'accessible' : 'staff',
+  status: (['available', 'occupied', 'available', 'reserved', 'available', 'occupied', 'available', 'available', 'unavailable', 'available', 'reserved', 'available', 'occupied', 'available', 'available', 'available', 'occupied', 'available', 'reserved', 'available', 'available', 'occupied', 'available', 'available', 'available'] as SpaceStatus[])[index],
+}))
 
-ÜXÙJHOˆÜXÙU[HÙ^O^ÜÜXÙK›[X™\ŸHÜXÙO^ÜÜXÙ_HÙ[XİY^ÜÙ[XİY›[X™\ˆOOHÜXÙK›[X™\ŸHÛ”Ù[Xİ^ÜÙ]Ù[XİYHÏŠ_BˆÙ]‚ˆ]ˆÛ\ÜÓ˜[YOH™Ø]K\]Ü[ˆÛ\ÜÓ˜[YOH™Ø]K[[™HˆÏÜ[ˆÛ\ÜÓ˜[YOH™Ø]KZXÛÛˆ¸¡¥OÜÜ[İ›Û™Ïİ
-	ÜÚ\™Y[Q^]	Ê_OÜİ›Û™ÏÜ[ˆÛ\ÜÓ˜[YOH™Ø]K[[™HˆÏÙ]‚ˆÙ]‚ˆÙš[\™Y›[™İOOH	‰ˆÛ\ÜÓ˜[YOH™[\K\ÙX\˜Úİ
-	Û›ÔÜXÙ\Ñ›İ[™	Ê_OÜŸBˆ]ˆÛ\ÜÓ˜[YOHœ[™[Y›Ûİ\ˆÜ[İ
-	ÜÚİÚ[™ÔÜXÙ\ÉËÈÛİ[ˆš[\™Y›[™İJ_OÜÜ[Ü[İ
-	ÜØ[\Q]Q\ØÛZ[Y\‰Ê_OÜÜ[Ù]‚ˆÜÙXİ[Û‚‚ˆÙXİ[ÛˆÛ\ÜÓ˜[YOH˜™[İËYÜšY‚ˆ\XÛHÛ\ÜÓ˜[YOH˜ÛÛ[\[™[š[\œË\[™[‚ˆ]ˆÛ\ÜÓ˜[YOHœ[™[ZXY[™ÈÛÛ\Xİ]]ˆÛ\ÜÓ˜[YOHœ[™[]]K[[™HÜ[ˆÛ\ÜÓ˜[YOHœÙXİ[Û‹ZXÛÛˆ¸£%OÜÜ[İ
-	Ùš[™TÜXÙIÊ_OÚÙ]İ
-	Ùš[\PØ]YÛÜIÊ_OÜÙ]Ù]‚ˆX™[Û\ÜÓ˜[YOH™šY[[X™[ˆ[›ÜHœÜXÙK\ÙX\˜Úİ
-	ÜÜXÙSÜØ]YÛÜIÊ_OÛX™[‚ˆ]ˆÛ\ÜÓ˜[YOHœÙX\˜ÚYšY[Ü[¸£%OÜÜ[[œ]YHœÜXÙK\ÙX\˜Úˆ˜[YO^Ü]Y\_HÛÚ[™ÙO^Ê]™[
-HOˆÙ]]Y\J]™[\™Ù]˜[YJ_HXÙZÛ\^İ
-	ÜÙX\˜ÚXÙZÛ\‰Ê_HÏ]ÛˆÛÛXÚÏ^Ê
-HOˆÙ]]Y\J	ÉÊ_H\šXK[X™[^İ
-	ØÛX\”ÙX\˜Ú	Ê_O°åÏØ]ÛÙ]‚ˆ]ˆÛ\ÜÓ˜[YOH˜Ø]YÛÜKYš[\œÈÖÉØ[	Ë	Üİ[™\™	Ë	İš\	Ë	ØXØÙ\ÜÚX›IË	ÜİY™‰×K›X\
+function LanguageButton() {
+  const { t } = useTranslation()
+  return <button className="utility-button language-button" onClick={() => i18n.changeLanguage(i18n.language === 'en' ? 'ka' : 'en')} aria-label={t('switchLanguage')}>{i18n.language === 'en' ? 'áƒ¥áƒáƒ ' : 'Eng'}</button>
+}
 
-][JHOˆ]ÛˆÙ^O^Ú][_HÛ\ÜÓ˜[YO^ØØ]YÛÜHOOH][HÈ	Ùš[\‹XÚ\Ù[XİY	Èˆ	Ùš[\‹XÚ\	ßHÛÛXÚÏ^Ê
-HOˆÙ]Ø]YÛÜJ][J_Oİ
-][HOOH	Ø[	ÈÈ	Ø[ÜXÙ\ÉÈˆ][J_OØ]ÛŠ_OÙ]‚ˆØ\XÛO‚ˆ\XÛHÛ\ÜÓ˜[YOH˜ÛÛ[\[™[Ù[XİY\[™[‚ˆ]ˆÛ\ÜÓ˜[YOHœ[™[ZXY[™ÈÛÛ\Xİ]]ˆÛ\ÜÓ˜[YOHœ[™[]]K[[™HÜ[ˆÛ\ÜÓ˜[YOHœÙXİ[Û‹ZXÛÛˆ¸£%ÜÜ[İ
-	ÜÜXÙQ]Z[ÉÊ_OÚÙ]İ
-	ÜÙ[XİYÜXÙIÊ_OÜÙ]Ü[ˆÛ\ÜÓ˜[YO^Øİ]\ËX˜YÙH	ÜÙ[XİYœİ]\ßXOİ
-Ù[XİYœİ]\Ê_OÜÜ[Ù]‚ˆ]ˆÛ\ÜÓ˜[YOHœÜXÙKY]Z[]ˆÛ\ÜÓ˜[YO^Ø]Z[[[X™\ˆ	ÜÙ[XİY˜Ø]YÛÜ_XOÔİš[™ÊÙ[XİY›[X™\ŠKœYİ\
-‹	Ì	Ê_OÙ]]İ›Û™Ïİ
-	ÜÜXÙS[X™\‰ËÈ[X™\ˆÙ[XİY›[X™\ˆJ_OÜİ›Û™Ïİ
-Ù[XİY˜Ø]YÛÜJ_H0­ÈÜÙ[XİYœİ]\ÈOOH	Ø]˜Z[X›IÈÈ
-	ØØ[™T™\Ù\™Y	ÊHˆ
-	Ü™\Ù\˜][Û•[˜]˜Z[X›IÊ_OÜÙ]Ù]‚ˆ]ˆÛ\ÜÓ˜[YOHœÙ[XİYXXİ[ÛœÈ[šÈÏH‹Ü™YÚ\İ\ˆˆÛ\ÜÓ˜[YOHœš[X\KX]Ûˆ[X]Ûˆİ
-	ÜÚYÛ’[•Ô™\Ù\™IÊ_HÜ[¸¡¤ÜÜ[Ó[šÏÙ]‚ˆØ\XÛO‚ˆÜÙXİ[Û‚‚ˆÙXİ[ÛˆÛ\ÜÓ˜[YOHœš]˜XŞK[›İHˆYH˜X›İ]Ü[ˆÛ\ÜÓ˜[YOHœš]˜XŞKZXÛÛˆ¸¤æÜÜ[İ›Û™Ïİ
-	Ù[[Ó›İXÙU]IÊ_OÜİ›Û™Ïˆİ
-	Ù[[Ó›İXÙIÊ_OÜÜÙXİ[Û‚ˆ›Ûİ\ˆÛ\ÜÓ˜[YOH™\Ú›Ø\™Y›Ûİ\ˆÜ[°ªHÛ™]È]J
-K™Ù][YX\Š
-_H0­Èİ
-	İ[š]™\œÚ]IÊ_OÜÜ[Ü[İ
-	Ú[™\[™[Ş\İ[IÊ_OÜÜ[Ù›Ûİ\‚ˆÙ]‚ˆÛXZ[‚ˆÙ]‚ˆ
-BŸB‚™[˜İ[ÛˆÜXÙU[JÈÜXÙKÙ[XİYÛ”Ù[XİNˆÈÜXÙNˆ\šÚ[™ÔÜXÙNÈÙ[XİYˆ›ÛÛX[ÈÛ”Ù[Xİˆ
-ÜXÙNˆ\šÚ[™ÔÜXÙJHOˆ›ÚYJHÂˆÛÛœİÈHH\ÙU˜[œÛ][ÛŠ
-Bˆ™]\›ˆ]Ûˆ\OH˜]ÛˆˆÛ\ÜÓ˜[YO^ØÜXÙK][H	ÜÜXÙKœİ]\ßH	ÜÜXÙK˜Ø]YÛÜ_H	ÜÙ[XİYÈ	ÜÙ[XİY	Èˆ	ÉßXHÛÛXÚÏ^Ê
-HOˆÛ”Ù[Xİ
-ÜXÙJ_H\šXK\™\ÜÙY^ÜÙ[XİYH\šXK[X™[^Ø	İ
-	ÜÜXÙS[X™\‰ËÈ[X™\ˆÜXÙK›[X™\ˆJ_K	İ
-ÜXÙK˜Ø]YÛÜJ_K	İ
-ÜXÙKœİ]\Ê_XO‚ˆÜ[ˆÛ\ÜÓ˜[YOH[K[[X™\ˆÔİš[™ÊÜXÙK›[X™\ŠKœYİ\
-‹	Ì	Ê_OÜÜ[Ü[ˆÛ\ÜÓ˜[YOH[K\Ş[X›Ûˆ\šXKZY[HYHÜÜXÙKœİ]\ÈOOH	ÛØØİ\YY	ÈÈ	ø¥¬	ÈˆÜXÙK˜Ø]YÛÜHOOH	ØXØÙ\ÜÚX›IÈÈ	ø¦oÉÈˆÜXÙK˜Ø]YÛÜHOOH	İš\	ÈÈ	ø¦!IÈˆÜXÙK˜Ø]YÛÜHOOH	ÜİY™‰ÈÈ	ÔÉÈˆ	Ô	ßOÜÜ[Ü[ˆÛ\ÜÓ˜[YOH[KXØ]YÛÜHİ
-	ÜÜXÙK˜Ø]YÛÜ_TÚÜ
-_OÜÜ[‚ˆØ]Û‚ŸB‚™[˜İ[Ûˆ]]YÙJ
-HÂˆÛÛœİÈHH\ÙU˜[œÛ][ÛŠ
-BˆÛÛœİÜ™YÚ\İ\‹Ù]™YÚ\İ\—HH\ÙTİ]JYJBˆÛÛœİÛ›İXÙKÙ]›İXÙWHH\ÙTİ]J	ÉÊBˆÛÛœİÜÚİÔ\ÜİÛÜ™Ù]ÚİÔ\ÜİÛÜ™HH\ÙTİ]J˜[ÙJBˆÛÛœİ[™TİX›Z]H
-]™[ˆ™XXİ‘›Ü›Q]™[S›Ü›Q[[Y[ŠHOˆÂˆ]™[œ™]™[Y˜][
+function ParkingPage() {
+  const { t } = useTranslation()
+  const navigate = useNavigate()
+  const [health, setHealth] = useState<'checking' | 'ready' | 'offline'>('checking')
+  const [query, setQuery] = useState('')
+  const [category, setCategory] = useState('all')
+  const [selected, setSelected] = useState<ParkingSpace>(spaces[0])
+  const [dark, setDark] = useState(() => localStorage.getItem('cu-parking-theme') === 'dark')
 
-BˆÙ]›İXÙJ
-	Ø]]›İ™XYIÊJBˆB‚ˆ™]\›ˆXZ[ˆÛ\ÜÓ˜[YOH˜]]\YÙH‚ˆXY\ˆÛ\ÜÓ˜[YOH˜]]]Ü˜\ˆ[šÈÏH‹ÈˆÛ\ÜÓ˜[YOH˜]]X˜XÚÈ¸¡¤Ü[İ
-	Ø˜XÚÕÔ\šÚ[™ÉÊ_OÜÜ[Ó[šÏ[™İXYÙP]ÛˆÏÚXY\‚ˆ]ˆÛ\ÜÓ˜[YOH˜]]XØ\™]Ü˜\‚ˆÙXİ[ÛˆÛ\ÜÓ˜[YOH˜]]XØ\™‚ˆ]ˆÛ\ÜÓ˜[YOH˜]]XØ\™ZXY[šÈÏH‹ÈˆÛ\ÜÓ˜[YOH[š]™\œÚ]K[X\šÈ]][X\šÈˆ\šXK[X™[^İ
-	ÚÛYIÊ_OÜ[ÕOÜÜ[Ó[šÏ]ÛˆÛ\ÜÓ˜[YOH˜]][[™ÈˆÛÛXÚÏ^Ê
-HOˆLN‹˜Ú[™ÙS[™İXYÙJLN‹›[™İXYÙHOOH	Ù[‰ÈÈ	ÚØIÈˆ	Ù[‰Ê_OÚLN‹›[™İXYÙHOOH	Ù[‰ÈÈ	ø`éx`ä8`è	Èˆ	Ñ[™ÉßOØ]ÛÙ]‚ˆÛ\ÜÓ˜[YOH˜]]Y^YXœ›İÈİ
-	İ[š]™\œÚ]IÊ_OÜOÜ™YÚ\İ\ˆÈ
-	ØÜ™X]V[İ\XØÛİ[	ÊHˆ
-	İÙ[ÛÛYP˜XÚÉÊ_OÚOÛ\ÜÓ˜[YOH˜]]\İX]HÜ™YÚ\İ\ˆÈ
-	Ü™YÚ\İ\”İX]IÊHˆ
-	ÛÙÚ[”İX]IÊ_OÜ‚ˆ]ˆÛ\ÜÓ˜[YOH˜]]]XœÈ]ÛˆÛ\ÜÓ˜[YO^È\™YÚ\İ\ˆÈ	ØXİ]™IÈˆ	ÉßHÛÛXÚÏ^Ê
-HOˆÈÙ]™YÚ\İ\Š˜[ÙJNÈÙ]›İXÙJ	ÉÊH_Oİ
-	ÜÚYÛ’[‰Ê_OØ]Û]ÛˆÛ\ÜÓ˜[YO^Ü™YÚ\İ\ˆÈ	ØXİ]™IÈˆ	ÉßHÛÛXÚÏ^Ê
-HOˆÈÙ]™YÚ\İ\ŠYJNÈÙ]›İXÙJ	ÉÊH_Oİ
-	Ü™YÚ\İ\‰Ê_OØ]ÛÙ]‚ˆ›Ü›HÛ”İX›Z]^Ú[™TİX›Z]O‚ˆÜ™YÚ\İ\ˆ	‰ˆX™[Û\ÜÓ˜[YOH˜]]YšY[Ü[İ
-	Ù[˜[YIÊ_OÜÜ[[œ]]]ĞÛÛ\]OH›˜[YHˆ™\]Z\™YXÙZÛ\^İ
-	Ù[˜[YTXÙZÛ\‰Ê_HÏÛX™[ŸBˆX™[Û\ÜÓ˜[YOH˜]]YšY[Ü[İ
-	İ[š]™\œÚ]Q[XZ[	Ê_OÜÜ[[œ]\OH™[XZ[ˆ]]ĞÛÛ\]OH™[XZ[ˆ™\]Z\™YXÙZÛ\H›˜[YPİK™YK™ÙHˆÏÛX™[‚ˆÜ™YÚ\İ\ˆ	‰ˆX™[Û\ÜÓ˜[YOH˜]]YšY[Ü[İ
-	İ™ZXÛT]IÊ_OÜÜ[[œ]]]ĞÛÛ\]OH›Ù™ˆˆ™\]Z\™YXÙZÛ\^İ
-	Ü]TXÙZÛ\‰Ê_HÏÛX™[ŸBˆX™[Û\ÜÓ˜[YOH˜]]YšY[Ü[İ
-	Ü\ÜİÛÜ™	Ê_OÜÜ[Ü[ˆÛ\ÜÓ˜[YOHœ\ÜİÛÜ™]Ü˜\[œ]\O^ÜÚİÔ\ÜİÛÜ™È	İ^	Èˆ	Ü\ÜİÛÜ™	ßH]]ĞÛÛ\]O^Ü™YÚ\İ\ˆÈ	Û™]Ë\\ÜİÛÜ™	Èˆ	Øİ\œ™[\\ÜİÛÜ™	ßH™\]Z\™YZ[“[™İ^Ü™YÚ\İ\ˆÈLˆˆ_HXÙZÛ\^Ü™YÚ\İ\ˆÈ
-	Ü\ÜİÛÜ™™\]Z\™[Y[	ÊHˆ	ø (¸ (¸ (¸ (¸ (¸ (¸ (¸ (¸ (¸ (¸ (¸ (‰ßHÏ]Ûˆ\OH˜]ÛˆˆÛÛXÚÏ^Ê
-HOˆÙ]ÚİÔ\ÜİÛÜ™
+  useEffect(() => {
+    fetch('/api/health')
+      .then((response) => { if (!response.ok) throw new Error('API unavailable'); return response.json() as Promise<Health> })
+      .then(() => setHealth('ready'))
+      .catch(() => setHealth('offline'))
+  }, [])
 
-İ\œ™[
-HOˆXİ\œ™[
-_OÜÚİÔ\ÜİÛÜ™È
-	ÚYIÊHˆ
-	ÜÚİÉÊ_OØ]ÛÜÜ[ÛX™[‚ˆÜ™YÚ\İ\ˆ	‰ˆX™[Û\ÜÓ˜[YOH˜]]YšY[Ü[İ
-	ØÛÛ™š\›T\ÜİÛÜ™	Ê_OÜÜ[[œ]\OHœ\ÜİÛÜ™ˆ]]ĞÛÛ\]OH›™]Ë\\ÜİÛÜ™ˆ™\]Z\™YZ[“[™İ^ÌLŸHXÙZÛ\^İ
-	ØÛÛ™š\›T\ÜİÛÜ™	Ê_HÏÛX™[ŸBˆÜ™YÚ\İ\ˆ	‰ˆ]ˆÛ\ÜÓ˜[YOH˜ÛÛœÙ[XÚXÚÈ[œ]YH\›\Èˆ\OH˜ÚXÚØ›Şˆ™\]Z\™YÏX™[[›ÜH\›\Èİ
-	ØYÜ™YUÕ\›\ÉÊ_OÛX™[]Z[ÈÛ\ÜÓ˜[YOHœÛXŞKY]Z[Èİ[[X\Oİ
-	Üš]˜XŞP[™YÜ™Y[Y[	Ê_OÜİ[[X\OÚLN‹›[™İXYÙHOOH	Ù[‰ÈÈ	Ôš]˜XŞH›İXÙH[™\Ù\ˆYÜ™Y[Y[^Ú[™HYY™Y›Ü™HXØÛİ[™YÚ\İ˜][Ûˆ\È[˜X›Y‰Èˆ	ø`ä8`ç8`ä¸`ä8`è8`æ8`ê8`æ8`èH8`è8`å8`ä¸`æ8`èx`è¸`è8`ä8`ê¸`æ8`æ8`èH8`êx`ä8`è8`åø`åx`ä8`æø`äø`å8`äø`ä8`å8`æø`ä8`è¸`å8`äx`ä8`æx`çx`ç8`é8`æ8`äø`å8`ç8`ê¸`æ8`ä8`æ¸`èø`è8`çx`äx`æ8`èH8`ê8`å8`è¸`éø`çx`äx`æ8`ç8`å8`äx`æ8`èx`ä8`äø`ä8`æø`çx`æø`ë¸`æø`ä8`è8`å8`äx`æ¸`æ8`èH8`ê8`å8`åø`ä8`ç8`ë¸`æø`å8`äx`æ8`èH8`è¸`å8`éx`èx`è¸`æ‰ßOÜÙ]Z[ÏÙ]ŸBˆÈ\™YÚ\İ\ˆ	‰ˆ]ˆÛ\ÜÓ˜[YOH™›Ü™Ûİ\›İÈ]Ûˆ\OH˜]ÛˆˆÛÛXÚÏ^Ê
-HOˆÙ]›İXÙJ
-	Ü\ÜİÛÜ™™\Ù]›İ™XYIÊJ_Oİ
-	Ù›Ü™Ûİ\ÜİÛÜ™	Ê_OØ]ÛÙ]ŸBˆÛ›İXÙH	‰ˆÛ\ÜÓ˜[YOH˜]][›İXÙHˆ›ÛOHœİ]\ÈÛ›İXÙ_OÜŸBˆ]ÛˆÛ\ÜÓ˜[YOH˜]]\İX›Z]ˆ\OHœİX›Z]Ü™YÚ\İ\ˆÈ
-	ØÜ™X]PXØÛİ[	ÊHˆ
-	ÜÚYÛ’[‰Ê_OØ]Û‚ˆÙ›Ü›O‚ˆ]ˆÛ\ÜÓ˜[YOH˜]]Y]šY\ˆÜ[ˆÏİ
-	ÛÜÛÛ[YUÚ]	Ê_OÜ[ˆÏÙ]‚ˆ]ÛˆÛ\ÜÓ˜[YOH™ÛÛÙÛKX]Ûˆˆ\OH˜]ÛˆˆÛÛXÚÏ^Ê
-HOˆÙ]›İXÙJ
-	Ù^\›˜[ÚYÛ’[•[˜]˜Z[X›IÊJ_OÜ[ˆÛ\ÜÓ˜[YOH™ÛÛÙÛKYÈ‘ÏÜÜ[İ
-	ØÛÛ[YUÚ]ÛÛÙÛIÊ_OØ]Û‚ˆÛ\ÜÓ˜[YOH˜]]Y[[Ë[›İH¸¤æİ
-	Ø]]›İ™XYIÊ_OÜ‚ˆÜÙXİ[Û‚ˆÙ]‚ˆÛXZ[‚ŸB‚™^ÜY˜][[˜İ[Ûˆ\
+  const toggleTheme = () => setDark((current) => {
+    localStorage.setItem('cu-parking-theme', current ? 'light' : 'dark')
+    return !current
+  })
+  const signOut = async () => {
+    await fetch('/api/auth/logout', { method: 'POST', credentials: 'include' }).catch(() => undefined)
+    navigate('/login', { replace: true })
+  }
+  const filtered = spaces.filter((space) => {
+    const queryMatch = !query || String(space.number).includes(query.trim()) || t(space.category).toLowerCase().includes(query.trim().toLowerCase())
+    return queryMatch && (category === 'all' || space.category === category)
+  })
+  const available = spaces.filter((space) => space.status === 'available').length
+  const occupied = spaces.filter((space) => space.status === 'occupied').length
+  const reserved = spaces.filter((space) => space.status === 'reserved').length
 
-HÂˆÛÛœİØØ][ÛˆH\ÙSØØ][ÛŠ
-Bˆ\ÙQY™™Xİ
+  return (
+    <div className={`dashboard ${dark ? 'theme-dark' : ''}`}>
+      <aside className="sidebar">
+        <Link to="/" className="institution-card" aria-label={t('home')}>
+          <span className="university-mark" aria-hidden="true"><span>CU</span></span>
+          <span><strong>{t('university')}</strong><small>{t('parkingPortal')}</small></span>
+        </Link>
+        <label className="side-search"><span aria-hidden="true">âŒ•</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder={t('search')} aria-label={t('searchSpaces')} /><kbd>K</kbd></label>
+        <nav className="side-nav" aria-label={t('mainNavigation')}>
+          <a className="nav-link active" href="#overview"><span>âŒ‚</span>{t('overview')}</a>
+          <a className="nav-link" href="#spaces"><span>â–¦</span>{t('parkingSpaces')}</a>
+          <a className="nav-link" href="#availability"><span>â—·</span>{t('availability')}</a>
+          <a className="nav-link" href="#about"><span>â“˜</span>{t('howItWorks')}</a>
+        </nav>
+        <div className="sidebar-bottom">
+          <div className="connection-state"><span className={`connection-dot ${health}`} /><span>{health === 'ready' ? t('servicesOnline') : health === 'offline' ? t('previewMode') : t('checkingServices')}</span></div>
+          <button className="sidebar-signin" onClick={signOut}><span>â†—</span>{t('signOut')}</button>
+        </div>
+      </aside>
 
+      <main className="dashboard-main" id="overview">
+        <header className="dashboard-topbar">
+          <div className="mobile-brand"><span className="university-mark small"><span>CU</span></span><strong>{t('parkingPortal')}</strong></div>
+          <div className="topbar-spacer" />
+          <span className="preview-pill"><span />{t('sampleData')}</span>
+          <LanguageButton />
+          <button className="utility-button theme-button" onClick={toggleTheme} aria-label={dark ? t('lightTheme') : t('darkTheme')}>{dark ? 'â˜¼' : 'â—'}</button>
+          <button type="button" className="top-signin signout-button" onClick={signOut}>{t('signOut')}</button>
+        </header>
 
-HOˆÈÚ[™İËœØÜ›ÛÊ
-HKÛØØ][Û‹œ]˜[YWJBˆ™]\›ˆ›İ]\Ï›İ]H]H‹Èˆ[[Y[^Ï\šÚ[™ÔYÙHÏŸHÏ›İ]H]H‹Ü™YÚ\İ\ˆˆ[[Y[^Ï]]YÙHÏŸHÏ›İ]H]H‹ÛÙÚ[ˆˆ[[Y[^Ï]]YÙHÏŸHÏ›İ]H]HŠˆˆ[[Y[^Ï˜]šYØ]HÏH‹Èˆ™\XÙHÏŸHÏÔ›İ]\Ï‚ŸB
+        <div className="page-content">
+          <section className="page-heading">
+            <div><p className="breadcrumb">{t('campusServices')} <span>/</span> {t('parking')}</p><h1>{t('campusParking')}</h1><p className="heading-subtitle">{t('parkingSubtitle')}</p></div>
+            <Link to="/parking" className="primary-button"><span>ï¼‹</span>{t('makeReservation')}</Link>
+          </section>
+
+          <section className="stats-grid" id="availability" aria-label={t('parkingOverview')}>
+            <article className="stat-card"><div className="stat-label"><span className="stat-icon green">â–¦</span>{t('availableSpaces')}</div><strong>{available}<small> / 25</small></strong><span className="stat-note">{t('readyToReserve')}</span></article>
+            <article className="stat-card"><div className="stat-label"><span className="stat-icon slate">â—‰</span>{t('occupied')}</div><strong>{occupied}<small> / 25</small></strong><span className="stat-note">{t('currentlyInUse')}</span></article>
+            <article className="stat-card"><div className="stat-label"><span className="stat-icon blue">â—·</span>{t('reserved')}</div><strong>{reserved}<small> / 25</small></strong><span className="stat-note">{t('upcomingArrivals')}</span></article>
+            <article className="stat-card lot-card"><div className="stat-label"><span className="stat-icon amber">âŒ–</span>{t('campusLot')}</div><strong>{t('mainCampus')}</strong><span className="stat-note">{t('operatingHours')}: 07:00â€“00:00</span></article>
+          </section>
+
+          <section className="content-panel lot-panel" id="spaces">
+            <div className="panel-heading">
+              <div><div className="panel-title-line"><span className="section-icon">â–¦</span><h2>{t('liveParkingLayout')}</h2></div><p>{t('layoutHint')}</p></div>
+              <span className="sample-tag">{t('illustrativeOnly')}</span>
+            </div>
+            <div className="legend" aria-label={t('statusLegend')}>
+              {(['available', 'occupied', 'reserved', 'unavailable'] as SpaceStatus[]).map((status) => <span key={status}><i className={`legend-dot ${status}`} />{t(status)}</span>)}
+            </div>
+            <div className="lot-scene">
+              <div className="lot-edge-label">{t('campusBuilding')}</div>
+              <div className="lot-grid" aria-label={t('parkingSpaces')}>
+                {filtered.filter((space) => space.number <= 10).map((space) => <SpaceTile key={space.number} space={space} selected={selected.number === space.number} onSelect={setSelected} />)}
+                <div className="driving-aisle"><span>â†</span><span>{t('drivingAisle')}</span><span>â†’</span></div>
+                {filtered.filter((space) => space.number > 10).map((space) => <SpaceTile key={space.number} space={space} selected={selected.number === space.number} onSelect={setSelected} />)}
+              </div>
+              <div className="gate-path"><span className="gate-line" /><span className="gate-icon">â†•</span><strong>{t('sharedEntryExit')}</strong><span className="gate-line" /></div>
+            </div>
+            {filtered.length === 0 && <p className="empty-search">{t('noSpacesFound')}</p>}
+            <div className="panel-footer"><span>{t('showingSpaces', { count: filtered.length })}</span><span>{t('sampleDataDisclaimer')}</span></div>
+          </section>
+
+          <section className="below-grid">
+            <article className="content-panel filters-panel">
+              <div className="panel-heading compact"><div><div className="panel-title-line"><span className="section-icon">âŒ•</span><h2>{t('findASpace')}</h2></div><p>{t('filterByCategory')}</p></div></div>
+              <label className="field-label" htmlFor="space-search">{t('spaceOrCategory')}</label>
+              <div className="search-field"><span>âŒ•</span><input id="space-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder={t('searchPlaceholder')} /><button onClick={() => setQuery('')} aria-label={t('clearSearch')}>Ã—</button></div>
+              <div className="category-filters">{['all', 'standard', 'vip', 'accessible', 'staff'].map((item) => <button key={item} className={category === item ? 'filter-chip selected' : 'filter-chip'} onClick={() => setCategory(item)}>{t(item === 'all' ? 'allSpaces' : item)}</button>)}</div>
+            </article>
+            <article className="content-panel selected-panel">
+              <div className="panel-heading compact"><div><div className="panel-title-line"><span className="section-icon">âŒ–</span><h2>{t('spaceDetails')}</h2></div><p>{t('selectedSpace')}</p></div><span className={`status-badge ${selected.status}`}>{t(selected.status)}</span></div>
+              <div className="space-detail"><div className={`detail-number ${selected.category}`}>{String(selected.number).padStart(2, '0')}</div><div><strong>{t('spaceNumber', { number: selected.number })}</strong><p>{t(selected.category)} Â· {selected.status === 'available' ? t('canBeReserved') : t('reservationUnavailable')}</p></div></div>
+              <div className="selected-actions"><Link to="/parking" className="primary-button full-button">{t('signInToReserve')} <span>â†’</span></Link></div>
+            </article>
+          </section>
+
+          <section className="privacy-note" id="about"><span className="privacy-icon">â“˜</span><p><strong>{t('demoNoticeTitle')}</strong> {t('demoNotice')}</p></section>
+          <footer className="dashboard-footer"><span>Â© {new Date().getFullYear()} Â· {t('university')}</span><span>{t('independentSystem')}</span></footer>
+        </div>
+      </main>
+    </div>
+  )
+}
+
+function SpaceTile({ space, selected, onSelect }: { space: ParkingSpace; selected: boolean; onSelect: (space: ParkingSpace) => void }) {
+  const { t } = useTranslation()
+  return <button type="button" className={`space-tile ${space.status} ${space.category} ${selected ? 'selected' : ''}`} onClick={() => onSelect(space)} aria-pressed={selected} aria-label={`${t('spaceNumber', { number: space.number })}, ${t(space.category)}, ${t(space.status)}`}>
+    <span className="tile-number">{String(space.number).padStart(2, '0')}</span><span className="tile-symbol" aria-hidden="true">{space.status === 'occupied' ? 'â–°' : space.category === 'accessible' ? 'â™¿' : space.category === 'vip' ? 'â˜…' : space.category === 'staff' ? 'S' : 'P'}</span><span className="tile-category">{t(`${space.category}Short`)}</span>
+  </button>
+}
+
+function AuthPage() {
+  const { t } = useTranslation()
+  const location = useLocation()
+  const navigate = useNavigate()
+  const mode = location.pathname === '/register' ? 'register' : location.pathname === '/forgot-password' ? 'forgot' : 'login'
+  const register = mode === 'register'
+  const forgot = mode === 'forgot'
+  const [email, setEmail] = useState('')
+  const [password, setPassword] = useState('')
+  const [notice, setNotice] = useState('')
+  const [localLink, setLocalLink] = useState('')
+  const [busy, setBusy] = useState(false)
+  const [showPassword, setShowPassword] = useState(false)
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault()
+    setBusy(true)
+    setNotice('')
+    setLocalLink('')
+    try {
+      const endpoint = register ? '/api/auth/register' : forgot ? '/api/auth/password/forgot' : '/api/auth/login'
+      const payload = forgot ? { email } : { email, password }
+      const response = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'include', body: JSON.stringify(payload) })
+      const result = await response.json()
+      if (!response.ok) {
+        setNotice(response.status === 401 ? t('loginFailed') : result.detail || t('networkError'))
+        return
+      }
+      if (!register && !forgot) {
+        navigate('/parking', { replace: true })
+        return
+      }
+      setNotice(register ? t('registrationSent') : t('forgotSent'))
+      if (register || forgot) {
+        const mailbox = await fetch('/api/dev/mail/latest', { headers: { 'X-Dev-Mail-For': email }, credentials: 'include' })
+        if (mailbox.ok) {
+          const localMessage = await mailbox.json() as { link: string }
+          setLocalLink(localMessage.link)
+          setNotice(register ? t('registrationLocalSent') : t('forgotLocalSent'))
+        }
+      }
+    } catch {
+      setNotice(t('networkError'))
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  return <main className="auth-page">
+    <header className="auth-topbar"><Link to="/login" className="auth-back">â† <span>{t('backToParking')}</span></Link><LanguageButton /></header>
+    <div className="auth-card-wrap">
+      <section className="auth-card">
+        <div className="auth-card-head"><Link to="/login" className="university-mark auth-mark" aria-label={t('home')}><span>CU</span></Link><button className="auth-lang" onClick={() => i18n.changeLanguage(i18n.language === 'en' ? 'ka' : 'en')}>{i18n.language === 'en' ? 'áƒ¥áƒáƒ ' : 'Eng'}</button></div>
+        <p className="auth-eyebrow">{t('university')}</p><h1>{forgot ? t('forgotPassword') : register ? t('createYourAccount') : t('welcomeBack')}</h1><p className="auth-subtitle">{forgot ? t('forgotPassword') : register ? t('registerSubtitle') : t('loginSubtitle')}</p>
+        {!forgot && <div className="auth-tabs"><button className={!register ? 'active' : ''} onClick={() => navigate('/login')}>{t('signIn')}</button><button className={register ? 'active' : ''} onClick={() => navigate('/register')}>{t('register')}</button></div>}
+        <form onSubmit={handleSubmit}>
+          <label className="auth-field"><span>{t('universityEmail')}</span><input type="email" autoComplete="email" required maxLength={254} value={email} onChange={(event) => setEmail(event.target.value)} placeholder="name@gmail.com" /></label>
+          {!forgot && <label className="auth-field"><span>{t('password')}</span><span className="password-wrap"><input type={showPassword ? 'text' : 'password'} autoComplete={register ? 'new-password' : 'current-password'} required minLength={register ? 12 : 1} maxLength={128} value={password} onChange={(event) => setPassword(event.target.value)} placeholder={register ? t('passwordRequirement') : 'â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢'} /><button type="button" onClick={() => setShowPassword((current) => !current)}>{showPassword ? t('hide') : t('show')}</button></span></label>}
+          {mode === 'login' && <div className="forgot-row"><Link to="/forgot-password">{t('forgotPassword')}</Link></div>}
+          {notice && <p className="auth-notice" role="status">{notice}</p>}
+          {localLink && <p className="auth-notice local-mail"><a href={localLink}>{register ? t('localMailLink') : t('localResetLink')}</a></p>}
+          <button className="auth-submit" type="submit" disabled={busy}>{busy ? t('checking') : forgot ? t('forgotPassword') : register ? t('createAccount') : t('signIn')}</button>
+        </form>
+        {register && <details className="policy-details"><summary>{t('privacyStatementTitle')}</summary><p>{t('privacyStatementBody')}</p></details>}
+        {forgot && <p className="forgot-back"><Link to="/login">{t('signIn')}</Link></p>}
+      </section>
+    </div>
+  </main>
+}
+
+function VerificationPage() {
+  const { t } = useTranslation()
+  const [search] = useSearchParams()
+  const token = search.get('token') || ''
+  const [message, setMessage] = useState(t('checking'))
+  useEffect(() => {
+    if (!token) { setMessage(t('networkError')); return }
+    fetch('/api/auth/verify', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token }) })
+      .then(async (response) => { const body = await response.json(); setMessage(response.ok ? t('verificationComplete') : body.detail || t('networkError')) })
+      .catch(() => setMessage(t('networkError')))
+  }, [token, t])
+  return <main className="auth-page"><div className="auth-card-wrap"><section className="auth-card"><div className="auth-card-head"><span className="university-mark auth-mark"><span>CU</span></span><LanguageButton /></div><p className="auth-eyebrow">{t('university')}</p><h1>{t('verificationComplete')}</h1><p className="auth-notice" role="status">{message}</p><Link className="auth-submit auth-link-button" to="/login">{t('signIn')}</Link></section></div></main>
+}
+
+function PasswordResetPage() {
+  const { t } = useTranslation()
+  const [search] = useSearchParams()
+  const token = search.get('token') || ''
+  const [password, setPassword] = useState('')
+  const [confirmPassword, setConfirmPassword] = useState('')
+  const [notice, setNotice] = useState('')
+  const [busy, setBusy] = useState(false)
+  const submit = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault(); setNotice('')
+    if (password !== confirmPassword) { setNotice(t('passwordsDiffer')); return }
+    setBusy(true)
+    try {
+      const response = await fetch('/api/auth/password/reset', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token, password }) })
+      const body = await response.json()
+      setNotice(response.ok ? t('resetComplete') : body.detail || t('networkError'))
+    } catch { setNotice(t('networkError')) } finally { setBusy(false) }
+  }
+  return <main className="auth-page"><div className="auth-card-wrap"><section className="auth-card"><div className="auth-card-head"><span className="university-mark auth-mark"><span>CU</span></span><LanguageButton /></div><p className="auth-eyebrow">{t('university')}</p><h1>{t('resetPasswordTitle')}</h1><form onSubmit={submit}><label className="auth-field"><span>{t('password')}</span><input type="password" autoComplete="new-password" required minLength={12} maxLength={128} value={password} onChange={(event) => setPassword(event.target.value)} /></label><label className="auth-field"><span>{t('confirmPassword')}</span><input type="password" autoComplete="new-password" required minLength={12} maxLength={128} value={confirmPassword} onChange={(event) => setConfirmPassword(event.target.value)} /></label>{notice && <p className="auth-notice" role="status">{notice}</p>}<button className="auth-submit" disabled={busy || !token}>{busy ? t('checking') : t('resetPasswordTitle')}</button></form><p className="forgot-back"><Link to="/login">{t('signIn')}</Link></p></section></div></main>
+}
+
+function ProtectedParking() {
+  const { t } = useTranslation()
+  const navigate = useNavigate()
+  const [ready, setReady] = useState(false)
+  useEffect(() => {
+    fetch('/api/auth/me', { credentials: 'include' }).then((response) => {
+      if (!response.ok) navigate('/login', { replace: true })
+      else setReady(true)
+    }).catch(() => navigate('/login', { replace: true }))
+  }, [navigate])
+  return ready ? <ParkingPage /> : <main className="auth-page"><div className="auth-card-wrap">{t('accountLoading')}</div></main>
+}
+
+export default function App() {
+  const location = useLocation()
+  useEffect(() => { window.scrollTo(0, 0) }, [location.pathname])
+  return <Routes>
+    <Route path="/" element={<Navigate to="/register" replace />} />
+    <Route path="/register" element={<AuthPage />} />
+    <Route path="/login" element={<AuthPage />} />
+    <Route path="/forgot-password" element={<AuthPage />} />
+    <Route path="/verify" element={<VerificationPage />} />
+    <Route path="/password/reset" element={<PasswordResetPage />} />
+    <Route path="/parking" element={<ProtectedParking />} />
+    <Route path="*" element={<Navigate to="/login" replace />} />
+  </Routes>
+}
