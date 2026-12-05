@@ -25,4 +25,4 @@ Copy `.env.example` to `.env`, set `POSTGRES_PASSWORD` to a URL-safe password of
 - `backend/`: FastAPI service, SQLAlchemy database setup, and Alembic migration configuration.
 - `docker-compose.yml`: PostgreSQL, API, and Nginx-served frontend.
 
-This is the phase 1 foundation, not the completed parking product. Authentication, parking workflows, payments simulation, notifications, and AI demonstrations are scheduled for later phases.
+The frontend includes a bilingual campus parking dashboard and registration/sign-in design preview. Parking-space occupancy is clearly marked as synthetic. Authentication, reservations, payments simulation, notifications, and AI demonstrations remain later implementation phases; the auth form explains that it does not yet create accounts.
