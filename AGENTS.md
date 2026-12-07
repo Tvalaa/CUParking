@@ -21,10 +21,10 @@ Build a standalone browser based parking management system for Caucasus Universi
 
 ## Security requirements
 
-- Enforce roles and data ownership in backend endpoints and services.
+- Keep one standard user account type; enforce authentication and data ownership in backend endpoints and services.
 - Never log passwords, session secrets, reset/verification tokens, or uploaded image contents.
 - Hash passwords with Argon2id and use server managed sessions when authentication is implemented.
-- Validate input and uploads, protect secrets, and audit privileged operations.
+- Validate input and uploads, protect secrets, and audit sensitive operations.
 - Do not claim the system is perfectly secure.
 
 ## Database and migrations

@@ -1,4 +1,5 @@
 import hashlib
+import hmac
 import secrets
 from datetime import UTC, datetime, timedelta
 
@@ -22,6 +23,17 @@ def verify_password(password_hash: str, password: str) -> bool:
 
 def new_token() -> str:
     return secrets.token_urlsafe(32)
+
+
+def new_verification_code() -> str:
+    return f"{secrets.randbelow(1_000_000):06d}"
+
+
+def verification_code_digest(user_id: int, code: str, secret: str | None) -> str:
+    if not secret or len(secret) < 32:
+        raise RuntimeError("APP_SECRET must contain at least 32 characters")
+    value = f"cu-parking:email-verification:{user_id}:{code}".encode("utf-8")
+    return hmac.new(secret.encode("utf-8"), value, hashlib.sha256).hexdigest()
 
 
 def token_digest(token: str) -> str:

@@ -5,6 +5,7 @@ from alembic import context
 from sqlalchemy import engine_from_config, pool
 from app.core.database import Base
 import app.models.auth  # noqa: F401
+import app.models.parking  # noqa: F401
 
 config = context.config
 if config.config_file_name is not None:

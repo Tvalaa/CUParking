@@ -1,5 +1,7 @@
 from datetime import UTC, datetime, timedelta
 from hashlib import sha256
+import hmac
+import re
 from urllib.parse import urlsplit
 
 from fastapi import APIRouter, Depends, Header, HTTPException, Request, Response
@@ -11,9 +13,9 @@ from sqlalchemy.orm import Session
 from app.core.config import settings
 from app.core.database import get_db
 from app.core.email import local_outbox, send_email
-from app.core.security import COOKIE_NAME, expires_in, hash_password, is_expired, new_token, now_utc, token_digest, verify_password
+from app.core.security import COOKIE_NAME, expires_in, hash_password, is_expired, new_token, new_verification_code, now_utc, token_digest, verification_code_digest, verify_password
 from app.models.auth import AuthThrottle, PasswordResetToken, User, UserSession, VerificationToken
-from app.schemas.auth import Credentials, EmailRequest, PasswordReset, TokenRequest
+from app.schemas.auth import Credentials, EmailRequest, PasswordReset, UserProfileUpdate, VerificationCodeRequest
 
 router = APIRouter(prefix="/api", tags=["authentication"])
 GENERIC_ACCEPTED = "If the address can be used, check your email for the next step."
@@ -97,9 +99,10 @@ def _new_verification(db: Session, user: User) -> str:
     active = db.scalars(select(VerificationToken).where(VerificationToken.user_id == user.id, VerificationToken.used_at.is_(None))).all()
     for item in active:
         item.used_at = now
-    token = new_token()
-    db.add(VerificationToken(user_id=user.id, token_hash=token_digest(token), expires_at=expires_in(settings.verification_token_ttl_minutes)))
-    return token
+    code = new_verification_code()
+    digest = verification_code_digest(user.id, code, settings.app_secret)
+    db.add(VerificationToken(user_id=user.id, token_hash=digest, expires_at=expires_in(settings.verification_token_ttl_minutes)))
+    return code
 
 
 def _new_reset(db: Session, user: User) -> str:
@@ -112,9 +115,12 @@ def _new_reset(db: Session, user: User) -> str:
     return token
 
 
-def _send_verification(user: User, token: str) -> None:
-    link = f"{settings.public_base_url.rstrip('/')}/verify?token={token}"
-    send_email(user.email, "Verify your CU Parking account", f"Open this link to verify your email address:\n\n{link}\n")
+def _send_verification(user: User, code: str) -> None:
+    send_email(
+        user.email,
+        "Your CU Parking verification code",
+        f"Your email verification code is: {code}\n\nIt expires in {settings.verification_token_ttl_minutes} minutes. If you did not request it, ignore this message.\n",
+    )
 
 
 def _send_reset(user: User, token: str) -> None:
@@ -135,7 +141,15 @@ def _set_session_cookie(response: Response, raw_token: str) -> None:
 
 
 def _user_view(user: User) -> dict[str, object]:
-    return {"id": user.id, "email": user.email, "role": user.role, "email_verified": user.email_verified_at is not None}
+    return {
+        "id": user.id,
+        "email": user.email,
+        "email_verified": user.email_verified_at is not None,
+        "first_name": user.first_name,
+        "last_name": user.last_name,
+        "card_number": user.card_number,
+        "vehicle_plate": user.vehicle_plate,
+    }
 
 
 def get_current_user(request: Request, db: Session = Depends(get_db)) -> User:
@@ -151,18 +165,12 @@ def get_current_user(request: Request, db: Session = Depends(get_db)) -> User:
     return user
 
 
-def require_roles(*roles: str):
-    def dependency(user: User = Depends(get_current_user)) -> User:
-        if user.role not in roles:
-            raise HTTPException(status_code=403, detail="This account cannot perform that action.")
-        return user
-    return dependency
-
-
 @router.post("/auth/register", status_code=202)
 def register(payload: Credentials, request: Request, db: Session = Depends(get_db)) -> dict[str, str]:
     _require_same_origin(request)
     _enforce_throttle(db, request, "register", limit=5, window=timedelta(hours=1), block=timedelta(hours=1))
+    if not settings.app_secret or len(settings.app_secret) < 32:
+        raise HTTPException(status_code=503, detail="Email verification is not configured.")
     email = _normalized_email(payload.email)
     allowed_domain = settings.allowed_email_domain.strip().lower().lstrip("@").rstrip(".")
     if email.rsplit("@", 1)[-1] != allowed_domain:
@@ -172,7 +180,7 @@ def register(payload: Credentials, request: Request, db: Session = Depends(get_d
     if user and user.email_verified_at:
         return {"message": GENERIC_ACCEPTED}
     if user is None:
-        user = User(email=email, password_hash=hash_password(payload.password), role="student")
+        user = User(email=email, password_hash=hash_password(payload.password))
         db.add(user)
         try:
             db.flush()
@@ -192,15 +200,29 @@ def register(payload: Credentials, request: Request, db: Session = Depends(get_d
 
 
 @router.post("/auth/verify")
-def verify_email(payload: TokenRequest, request: Request, db: Session = Depends(get_db)) -> dict[str, str]:
+def verify_email(payload: VerificationCodeRequest, request: Request, db: Session = Depends(get_db)) -> dict[str, str]:
     _require_same_origin(request)
     _enforce_throttle(db, request, "verify", limit=12, window=timedelta(minutes=15), block=timedelta(minutes=15))
-    row = db.execute(select(VerificationToken).where(VerificationToken.token_hash == token_digest(payload.token))).scalar_one_or_none()
-    if not row or row.used_at or is_expired(row.expires_at):
-        raise HTTPException(status_code=400, detail="Verification link is invalid or expired.")
-    user = db.get(User, row.user_id)
-    if not user:
-        raise HTTPException(status_code=400, detail="Verification link is invalid or expired.")
+    email = _normalized_email(payload.email)
+    user = db.execute(select(User).where(User.email == email)).scalar_one_or_none()
+    row = None if not user else db.execute(
+        select(VerificationToken)
+        .where(VerificationToken.user_id == user.id, VerificationToken.used_at.is_(None))
+        .order_by(VerificationToken.created_at.desc())
+    ).scalars().first()
+    if not row or row.used_at or is_expired(row.expires_at) or not settings.app_secret:
+        raise HTTPException(status_code=400, detail="Verification code is invalid or expired.")
+    if row.attempts >= 5:
+        row.used_at = now_utc()
+        db.commit()
+        raise HTTPException(status_code=400, detail="Verification code is invalid or expired.")
+    row.attempts += 1
+    candidate = verification_code_digest(user.id, payload.code, settings.app_secret)
+    if not hmac.compare_digest(row.token_hash, candidate):
+        if row.attempts >= 5:
+            row.used_at = now_utc()
+        db.commit()
+        raise HTTPException(status_code=400, detail="Verification code is invalid or expired.")
     row.used_at = now_utc()
     user.email_verified_at = now_utc()
     db.commit()
@@ -241,6 +263,32 @@ def logout(request: Request, response: Response, db: Session = Depends(get_db)) 
 
 @router.get("/auth/me")
 def me(user: User = Depends(get_current_user)) -> dict[str, object]:
+    return _user_view(user)
+
+
+@router.patch("/auth/profile")
+def update_profile(
+    payload: UserProfileUpdate,
+    request: Request,
+    user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+) -> dict[str, object]:
+    _require_same_origin(request)
+    user.first_name = payload.first_name
+    user.last_name = payload.last_name
+    user.card_number = payload.card_number or None
+    user.vehicle_plate = payload.vehicle_plate
+    duplicate_plate = None if not payload.vehicle_plate else db.scalar(
+        select(User.id).where(User.vehicle_plate == payload.vehicle_plate, User.id != user.id).limit(1)
+    )
+    if duplicate_plate:
+        raise HTTPException(status_code=409, detail="This vehicle plate is already registered. Contact university IT for help.")
+    try:
+        db.commit()
+    except IntegrityError:
+        db.rollback()
+        raise HTTPException(status_code=409, detail="This vehicle plate is already registered. Contact university IT for help.")
+    db.refresh(user)
     return _user_view(user)
 
 
@@ -287,4 +335,8 @@ def latest_development_mail(email: EmailStr = Header(alias="X-Dev-Mail-For")) ->
     if not message:
         raise HTTPException(status_code=404, detail="No local test email is available for that address.")
     link = next((line.strip() for line in message.body.splitlines() if line.startswith(settings.public_base_url.rstrip("/") + "/")), "")
-    return {"subject": message.subject, "link": link}
+    code_match = re.search(r"(?m)^Your email verification code is: (\d{6})$", message.body)
+    result = {"subject": message.subject, "link": link}
+    if code_match:
+        result["code"] = code_match.group(1)
+    return result

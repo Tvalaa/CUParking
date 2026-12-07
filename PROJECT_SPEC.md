@@ -8,13 +8,13 @@ Create a standalone, operational browser application for a university project de
 
 ## Required capabilities
 
-- Four backend-enforced roles: student, staff, administrator, and security personnel, with least-privilege access and an explicit role-permission matrix.
+- One standard user account type with email/password authentication, mandatory email verification by six-digit code, password recovery, secure sessions, and account protection. The user has explicitly removed the four-role system from the current scope.
 - Independent registration and authentication, configurable university email domain, mandatory email verification, password recovery, secure sessions, account protection, one vehicle per account, and duplicate plate protection without exposing another user's identity.
 - A configurable parking lot seeded with 25 spaces: 15 standard, 4 VIP, 3 accessible, 3 staff-designated. Distinguish category from availability state; provide a contextual lot layout, shared gate and aisle, directions, legend, and clear space details.
 - Configurable operating schedules and exceptions; same-day reservations only; reservation conflict and duration rules; cancellation, simulated refund, arrival/departure, no-show, and appeal workflows.
 - Configurable hourly pricing with time-of-day and demand effects; timetable import; simulated payments; email provider abstraction and notification preferences.
 - Seven real, demonstrable AI disciplines: search, knowledge representation, uncertainty, optimization, machine learning, neural networks for uploaded plate images, and NLP. Document actual algorithms and limitations; optional external AI must be nonessential.
-- Student/staff, administrator, and security workflows; reports; audit logs; bilingual UI; theme switching; responsive behavior; demonstration data and defense walkthrough.
+- A single standard-user workflow; reports and audit logs as needed; bilingual UI; theme switching; responsive behavior; demonstration data and defense walkthrough.
 
 ## Architecture and implementation sequence
 
@@ -22,4 +22,4 @@ Recommended stack: React + TypeScript frontend; Python + FastAPI backend; SQLAlc
 
 ## Source contract
 
-The supplied assignment document contains the complete reservation timing, pricing, cancellation/refund, no-show, privacy, security, data model, documentation, and acceptance details. Consult that provided copy when implementing a feature and preserve its exact business rules.
+The supplied assignment document contains the complete reservation timing, pricing, cancellation/refund, no-show, privacy, security, data model, documentation, and acceptance details. The current user direction narrows the role model to one standard user; preserve the other specified business rules unless the user changes them.
